@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Ảnh đại diện">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3e8f6"/>
+      <stop offset="100%" stop-color="#cbd4ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#bg)"/>
+  <!-- Suit shoulders -->
+  <path d="M18 118c4-24 19-36 42-36s38 12 42 36" fill="#2c3e55"/>
+  <!-- White shirt collar -->
+  <path d="M47 82l13 20 13-20c-4-2-9-3-13-3s-9 1-13 3z" fill="#ffffff"/>
+  <!-- Tie -->
+  <path d="M57 86l3 24 3-24-3-4z" fill="#4f6d9a"/>
+  <!-- Neck -->
+  <rect x="52" y="68" width="16" height="17" rx="6" fill="#e5b89b"/>
+  <!-- Head -->
+  <ellipse cx="60" cy="48" rx="20" ry="23" fill="#f0c7ab"/>
+  <!-- Hair -->
+  <path d="M40 46c0-17 9-26 20-26 12 0 20 9 20 26 0 2-1 4-2 5-1-10-6-16-18-16s-17 6-18 16c-1-1-2-3-2-5z" fill="#4b3e35"/>
+</svg>
