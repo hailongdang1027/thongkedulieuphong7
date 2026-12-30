@@ -1,0 +1,23 @@
+name: CI/CD thongkedulieuphong7
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  ci-check:
+    name: Kiểm tra cú pháp PHP
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lấy mã nguồn
+        uses: actions/checkout@v4
+
+      - name: Cài PHP 8.2
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - name: Chạy php -l kiểm tra lỗi cú pháp
+        run: find . -name "*.php" -not -path "./vendor/*" -exec php -l {} +
